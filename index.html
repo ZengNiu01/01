@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZengNiu01/01</title>
+<title>曾牛 zengniu</title>
+<link rel="icon" href="CydiaIcon.png">
 <style>
 :root { color-scheme: light; --ink: #1f232b; --page: #f2f2f7; }
 * { box-sizing: border-box; }
@@ -42,8 +43,8 @@ a.open { color: #007aff; text-decoration: underline; }
 <script>
 const repository = "ZengNiu01/01";
 const source = new URL(".", location.href).href;
-const [owner, name] = repository.split("/");
-document.getElementById("title").textContent = name || repository;
+const [owner] = repository.split("/");
+document.getElementById("title").textContent = document.title;
 document.getElementById("address").textContent = source.replace(/^https?:[/][/]/, "").replace(/[/]+$/, "");
 document.getElementById("owner").textContent = "@" + owner;
 document.getElementById("open").href = "irisin://repository/add?url=" + encodeURIComponent(source);
